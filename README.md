@@ -1,18 +1,12 @@
-# Awesome-Branded-SMS-Sender-IDS
+# Awesome Branded SMS Sender IDs
 
-## Top Branded SMS Sender IDs Ecosystem
+## Top Branded Alphanumeric SMS Sender IDs, SMPP Gateways & CPaaS Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Branded Alphanumeric SMS Sender IDs, Carrier-Grade SMPP Gateways, A2P Messaging Routing, DLT/KYC Compliance & Self-Hosted SMS Infrastructure*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Branded Alphanumeric SMS Sender IDs, Carrier-Grade SMPP Gateways, A2P Messaging Routing, DLT/KYC Compliance, 2FA/OTP Delivery & Self-Hosted SMS Infrastructure*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Branded SMS Sender IDs**. These tools enable businesses and developers to send transactional alerts, 2FA/OTP verification codes, and branded notifications using custom alphanumeric Sender IDs (up to 11 characters, e.g., `ACMECORP`), manage regional carrier pre-registration and DLT/KYC templates, and route A2P SMS traffic over HTTP/REST and SMPP protocols.
+This repository tracks notable **CPaaS SaaS platforms** and **open-source projects** for **Branded SMS Sender IDs**. These tools enable businesses and developers to send transactional alerts, 2FA/OTP verification codes, and branded notifications using custom alphanumeric Sender IDs (up to 11 characters, e.g., `ACMECORP`), manage regional carrier pre-registration (TRAI DLT, 10DLC, UK/SG/UAE registries), and route high-throughput A2P SMS traffic over HTTP/REST and SMPP protocols.
 
 
 
