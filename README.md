@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global A2P SMS and CPaaS messaging market—where branded Alphanumeric Sender IDs serve as the primary enterprise authentication and notification channel—is valued at over **$65 billion** annually and continues to grow alongside digital banking, e-commerce, and 2FA adoption. The market is **moderately fragmented**: a handful of Tier-1 CPaaS giants (Twilio, Sinch, Infobip, Vonage) capture a significant share of global enterprise volume, while regional aggregators, carrier-direct providers, and specialized compliance gateways compete intensely on local DLT/KYC routing and per-message pricing.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global A2P SMS and CPaaS messaging market—where branded Alphanumeric Sende
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Novu](https://github.com/novuhq/novu)** [![GitHub stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
   Open-source notification infrastructure platform providing a unified API and workflow engine to orchestrate branded SMS Sender IDs alongside email, push, and in-app alerts.
@@ -124,7 +124,7 @@ The global A2P SMS and CPaaS messaging market—where branded Alphanumeric Sende
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -142,7 +142,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
