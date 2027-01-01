@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Branded SMS Sender IDs Banner" width="100%" />
+</p>
+
 # Awesome Branded SMS Sender IDs
 
 ## Top Branded Alphanumeric SMS Sender IDs, SMPP Gateways & CPaaS Ecosystem

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Glowing Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="110;140;110" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="960" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;910;960" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="210;170;210" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Signal Wave / Routing Flow on Right -->
+  <g opacity="0.65">
+    <path d="M 760 220 Q 860 150 960 210 T 1140 160" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-dasharray="8 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <circle cx="760" cy="220" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="960" cy="210" r="5" fill="#818cf8">
+      <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1140" cy="160" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Text (Highest Paint Order) -->
+  <g>
+    <rect x="64" y="54" width="176" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6" />
+    <text x="152" y="72" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#38bdf8" text-anchor="middle" letter-spacing="1.2">A2P SMS &amp; SMPP</text>
+
+    <text x="64" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Branded SMS Sender IDs
+    </text>
+
+    <text x="64" y="180" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated CPaaS Platforms, Carrier-Grade SMPP Gateways &amp; Open-Source Infrastructure
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 222)">
+      <rect x="0" y="0" width="142" height="34" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1" />
+      <text x="71" y="22" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">Alphanumeric IDs</text>
+
+      <rect x="156" y="0" width="136" height="34" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1" />
+      <text x="224" y="22" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">SMPP v3.4 / v5.0</text>
+
+      <rect x="306" y="0" width="146" height="34" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1" />
+      <text x="379" y="22" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">DLT &amp; KYC Ready</text>
+
+      <rect x="466" y="0" width="128" height="34" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1" />
+      <text x="530" y="22" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">2FA / OTP APIs</text>
+    </g>
+  </g>
+</svg>
