@@ -1,133 +1,263 @@
 # Awesome-Branded-SMS-Sender-IDS
 
-# Top Branded SMS Sender IDs Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Branded Alphanumeric SMS Sender IDs, Carrier-Grade SMPP Gateways, A2P Messaging Routing, DLT/KYC Compliance & Self-Hosted SMS Infrastructure*  
-**Last updated: January 2027**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Branded SMS Sender IDs**. These tools enable businesses and developers to send transactional alerts, 2FA/OTP verification codes, and branded notifications using custom alphanumeric Sender IDs (up to 11 characters, e.g., `ACMECORP`), manage regional carrier pre-registration and DLT/KYC templates, and route A2P SMS traffic over HTTP/REST and SMPP protocols.
-
-**Examples** include Twilio Alphanumeric Sender IDs, Sinch, Vonage, Infobip, MessageBird (Bird), Plivo, Telnyx, ClickSend, Bandwidth, and Telesign (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, carrier-grade SMPP v3.4/v5.0 gateways, dynamic Sender ID rewriting/mapping, high-throughput SMS routers, and GSM modem/HTTP SMS hubs — ideal for telecom engineers, CPaaS developers, messaging architects, and DevOps teams.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Twilio Alphanumeric Sender IDs (Messaging Services)](https://twilio.com)**  
-  Cloud communications platform supporting dynamic and pre-registered Alphanumeric Sender IDs across 140+ countries with automatic fallback to long codes/short codes and intelligent routing.
-
-- **[Sinch](https://sinch.com)**  
-  Global enterprise cloud communications provider offering direct Tier-1 carrier connections, branded Alphanumeric Sender IDs, RCS Business Messaging, and regional compliance management.
-
-- **[Vonage (Communications APIs)](https://vonage.com)**  
-  Global CPaaS platform delivering branded Sender IDs, programmable SMS/OTP APIs, adaptive routing, and automated regulatory registration across international markets.
-
-- **[Infobip](https://infobip.com)**  
-  Omnichannel cloud communications platform featuring global branded SMS Sender IDs, local DLT/carrier registration assistance, SMPP/HTTP APIs, and failover delivery.
-
-- **[Bird (formerly MessageBird)](https://bird.com)**  
-  Global cloud messaging and CRM platform supporting custom Alphanumeric Sender IDs, high-throughput A2P SMS delivery, and multi-channel fallback (WhatsApp, RCS, SMS).
-
-- **[Plivo](https://plivo.com)**  
-  Enterprise cloud communications platform providing Alphanumeric Sender IDs, Powerpack number pooling, carrier-grade SMS APIs, and global compliance onboarding.
-
-- **[Telnyx](https://telnyx.com)**  
-  Carrier-grade private network CPaaS offering global Alphanumeric Sender IDs, Mission Control Portal management, SMPP connectivity, and real-time delivery webhooks.
-
-- **[ClickSend](https://clicksend.com)**  
-  Cloud business communications gateway supporting custom Alpha Tags (Sender IDs), REST/SMPP APIs, email-to-SMS, and bulk transactional messaging.
-
-- **[Bandwidth](https://bandwidth.com)**  
-  Tier-1 network-owning CPaaS provider offering enterprise A2P messaging, short codes, toll-free, and international Alphanumeric Sender ID routing.
-
-- **[Telesign](https://telesign.com)**  
-  Digital identity and programmable communications platform specializing in branded OTP/2FA SMS delivery, phone-number intelligence, and global anti-fraud routing.
-
-## Open-Source GitHub Projects
-
-- **[Jasmin SMS Gateway](https://github.com)**  
-  Enterprise-grade, open-source Python/Twisted SMS gateway supporting SMPP v3.4 client/server, HTTP REST APIs, dynamic `source_addr` (Sender ID) rewriting, AMQP message queuing, and DLR tracking.
-
-- **[Kannel](https://github.com)**  
-  Battle-tested, high-performance open-source WAP and SMS gateway written in C widely used by telecom operators and aggregators for SMPP routing and custom Sender ID (`from`) injection.
-
-- **[PlaySMS](https://github.com)**  
-  Flexible web-based open-source SMS portal and management system supporting multi-user Sender ID whitelisting, approval workflows, and gateway plugins for Kannel, Jasmin, and Twilio.
-
-- **[SMSTools3](https://github.com)**  
-  Reliable open-source SMS server daemon engineered to manage GSM/3G/4G hardware modems and route incoming/outgoing SMS queues via filesystem and script hooks.
-
-- **[Kalkun](https://github.com)**  
-  Open-source web-based SMS management platform built on Gammu supporting multi-user access, scheduled messaging, auto-replies, and REST APIs.
-
-- **[Gammu & Wammu](https://github.com)**  
-  Mature open-source command-line utility and C library (`libGammu`) with `gammu-smsd` daemon for sending and receiving SMS across USB/serial GSM modems and phones.
-
-- **[RapidPro](https://github.com)**  
-  Open-source visual messaging workflow engine (developed with UNICEF) connecting to SMPP, Kannel, Twilio, and Infobip channels for large-scale public-interest and enterprise SMS campaigns.
-
-- **[SMSGate (Android SMS Gateway)](https://github.com)**  
-  Modern open-source self-hosted SMS gateway turning Android devices into REST-API-driven messaging nodes with webhook delivery reports and multi-device pooling.
-
-- **[Traccar SMS Gateway](https://github.com)**  
-  Lightweight open-source HTTP-to-SMS bridge enabling self-hosted applications to dispatch alerts and notifications through local SIM/cellular gateways.
-
-- **[go-smpp](https://github.com)**  
-  High-concurrency open-source Go implementation of the SMPP v3.4 protocol supporting custom `SourceAddr` / `SourceAddrTON` (Alphanumeric TON=5) binding for carrier trunks.
-
-- **[node-smpp](https://github.com)**  
-  Pure-JavaScript open-source SMPP v3.4 and v5.0 client/server library for Node.js enabling custom A2P SMS routers with full control over alphanumeric `source_addr` PDUs.
-
-- **[smpplib (Python SMPP Library)](https://github.com)**  
-  Clean open-source Python library for building SMPP v3.4 transceivers capable of setting `source_addr_ton=0x05` (Alphanumeric Sender ID) and handling asynchronous delivery receipts.
-
-- **[CloudHopper SMPP (Java)](https://github.com)**  
-  High-throughput, non-blocking Netty-based Java SMPP library built for carrier-grade SMSC and A2P messaging gateways.
-
-- **[OpenSMPP (Logica SMPP)](https://github.com)**  
-  Classic open-source Java SMPP protocol stack and simulator suite used to build and test custom SMSC connectors and Sender ID routing logic.
-
-- **[Novu](https://github.com)**  
-  Open-source notification infrastructure platform providing a unified API and workflow engine to orchestrate branded SMS Sender IDs alongside email, push, and in-app alerts.
-
-- **[Apprise](https://github.com)**  
-  Unified open-source notification library supporting 90+ messaging services including Twilio, Vonage, Sinch, Plivo, ClickSend, and custom HTTP/SMPP SMS gateways.
-
-### Additional Strong Open-Source Options
-
-- **[Melon / SMPP-Simulator (Selenium / Melrose Labs)](https://github.com)** for testing SMPP v3.4/v5.0 binds, Alphanumeric TON/NPI flags, and delivery receipt callbacks locally.
-- **[libphonenumber (Google)](https://github.com)** for parsing, validating, and E.164-formatting destination phone numbers before regional Sender ID routing.
-- **[Textbelt (Open-Source Core)](https://github.com)** for a simple, self-hosted Node.js REST API wrapper for sending outgoing SMS notifications.
-- **[Osmocom NITB / OsmoMSC](https://github.com)** for open-source GSM/3G core network and SMSC infrastructure in private cellular/telecom deployments.
-- **[Chatwoot](https://github.com)** for open-source omnichannel customer messaging integrating Twilio, Bandwidth, and custom SMS webhooks.
-
-**Frameworks for building custom systems**: Combine **Jasmin SMS Gateway** or **Kannel** (carrier-grade SMPP v3.4 routing & Alphanumeric `TON=5` Sender ID rewriting) with **Google libphonenumber** (E.164 normalization & country rules), **Novu** (multi-channel notification workflows & fallback), and **SMPP Simulator** (local PDU testing) for a complete self-hosted branded SMS infrastructure.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Branded Alphanumeric Sender IDs are **one-way only** (recipients cannot reply directly) and are strictly regulated by regional telecom authorities (such as **TRAI DLT** registration in India, **10DLC** in the US, and sender registries in the UK, Singapore, and UAE); sending unregistered alphanumeric traffic may result in carrier blocking or fines.
-- Self-hosted SMPP gateways require direct commercial agreements with licensed telecom carriers or A2P aggregators to inject custom Alphanumeric Sender IDs (`TON=5`).
-
----
-
-**Made for telecom engineers, CPaaS developers, messaging architects, and open-source builders.**  
+## Top Branded SMS Sender IDs Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on Branded Alphanumeric SMS Sender IDs, Carrier-Grade SMPP Gateways, A2P Messaging Routing, DLT/KYC Compliance & Self-Hosted SMS Infrastructure*  
+
+**Last updated: January 2027**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Branded SMS Sender IDs**. These tools enable businesses and developers to send transactional alerts, 2FA/OTP verification codes, and branded notifications using custom alphanumeric Sender IDs (up to 11 characters, e.g., `ACMECORP`), manage regional carrier pre-registration and DLT/KYC templates, and route A2P SMS traffic over HTTP/REST and SMPP protocols.
+
+
+
+**Examples** include Twilio Alphanumeric Sender IDs, Sinch, Vonage, Infobip, MessageBird (Bird), Plivo, Telnyx, ClickSend, Bandwidth, and Telesign (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, carrier-grade SMPP v3.4/v5.0 gateways, dynamic Sender ID rewriting/mapping, high-throughput SMS routers, and GSM modem/HTTP SMS hubs — ideal for telecom engineers, CPaaS developers, messaging architects, and DevOps teams.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Twilio Alphanumeric Sender IDs (Messaging Services)](https://twilio.com)**  
+
+  Cloud communications platform supporting dynamic and pre-registered Alphanumeric Sender IDs across 140+ countries with automatic fallback to long codes/short codes and intelligent routing.
+
+
+
+- **[Sinch](https://sinch.com)**  
+
+  Global enterprise cloud communications provider offering direct Tier-1 carrier connections, branded Alphanumeric Sender IDs, RCS Business Messaging, and regional compliance management.
+
+
+
+- **[Vonage (Communications APIs)](https://vonage.com)**  
+
+  Global CPaaS platform delivering branded Sender IDs, programmable SMS/OTP APIs, adaptive routing, and automated regulatory registration across international markets.
+
+
+
+- **[Infobip](https://infobip.com)**  
+
+  Omnichannel cloud communications platform featuring global branded SMS Sender IDs, local DLT/carrier registration assistance, SMPP/HTTP APIs, and failover delivery.
+
+
+
+- **[Bird (formerly MessageBird)](https://bird.com)**  
+
+  Global cloud messaging and CRM platform supporting custom Alphanumeric Sender IDs, high-throughput A2P SMS delivery, and multi-channel fallback (WhatsApp, RCS, SMS).
+
+
+
+- **[Plivo](https://plivo.com)**  
+
+  Enterprise cloud communications platform providing Alphanumeric Sender IDs, Powerpack number pooling, carrier-grade SMS APIs, and global compliance onboarding.
+
+
+
+- **[Telnyx](https://telnyx.com)**  
+
+  Carrier-grade private network CPaaS offering global Alphanumeric Sender IDs, Mission Control Portal management, SMPP connectivity, and real-time delivery webhooks.
+
+
+
+- **[ClickSend](https://clicksend.com)**  
+
+  Cloud business communications gateway supporting custom Alpha Tags (Sender IDs), REST/SMPP APIs, email-to-SMS, and bulk transactional messaging.
+
+
+
+- **[Bandwidth](https://bandwidth.com)**  
+
+  Tier-1 network-owning CPaaS provider offering enterprise A2P messaging, short codes, toll-free, and international Alphanumeric Sender ID routing.
+
+
+
+- **[Telesign](https://telesign.com)**  
+
+  Digital identity and programmable communications platform specializing in branded OTP/2FA SMS delivery, phone-number intelligence, and global anti-fraud routing.
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[Jasmin SMS Gateway](https://github.com)**  
+
+  Enterprise-grade, open-source Python/Twisted SMS gateway supporting SMPP v3.4 client/server, HTTP REST APIs, dynamic `source_addr` (Sender ID) rewriting, AMQP message queuing, and DLR tracking.
+
+
+
+- **[Kannel](https://github.com)**  
+
+  Battle-tested, high-performance open-source WAP and SMS gateway written in C widely used by telecom operators and aggregators for SMPP routing and custom Sender ID (`from`) injection.
+
+
+
+- **[PlaySMS](https://github.com)**  
+
+  Flexible web-based open-source SMS portal and management system supporting multi-user Sender ID whitelisting, approval workflows, and gateway plugins for Kannel, Jasmin, and Twilio.
+
+
+
+- **[SMSTools3](https://github.com)**  
+
+  Reliable open-source SMS server daemon engineered to manage GSM/3G/4G hardware modems and route incoming/outgoing SMS queues via filesystem and script hooks.
+
+
+
+- **[Kalkun](https://github.com)**  
+
+  Open-source web-based SMS management platform built on Gammu supporting multi-user access, scheduled messaging, auto-replies, and REST APIs.
+
+
+
+- **[Gammu & Wammu](https://github.com)**  
+
+  Mature open-source command-line utility and C library (`libGammu`) with `gammu-smsd` daemon for sending and receiving SMS across USB/serial GSM modems and phones.
+
+
+
+- **[RapidPro](https://github.com)**  
+
+  Open-source visual messaging workflow engine (developed with UNICEF) connecting to SMPP, Kannel, Twilio, and Infobip channels for large-scale public-interest and enterprise SMS campaigns.
+
+
+
+- **[SMSGate (Android SMS Gateway)](https://github.com)**  
+
+  Modern open-source self-hosted SMS gateway turning Android devices into REST-API-driven messaging nodes with webhook delivery reports and multi-device pooling.
+
+
+
+- **[Traccar SMS Gateway](https://github.com)**  
+
+  Lightweight open-source HTTP-to-SMS bridge enabling self-hosted applications to dispatch alerts and notifications through local SIM/cellular gateways.
+
+
+
+- **[go-smpp](https://github.com)**  
+
+  High-concurrency open-source Go implementation of the SMPP v3.4 protocol supporting custom `SourceAddr` / `SourceAddrTON` (Alphanumeric TON=5) binding for carrier trunks.
+
+
+
+- **[node-smpp](https://github.com)**  
+
+  Pure-JavaScript open-source SMPP v3.4 and v5.0 client/server library for Node.js enabling custom A2P SMS routers with full control over alphanumeric `source_addr` PDUs.
+
+
+
+- **[smpplib (Python SMPP Library)](https://github.com)**  
+
+  Clean open-source Python library for building SMPP v3.4 transceivers capable of setting `source_addr_ton=0x05` (Alphanumeric Sender ID) and handling asynchronous delivery receipts.
+
+
+
+- **[CloudHopper SMPP (Java)](https://github.com)**  
+
+  High-throughput, non-blocking Netty-based Java SMPP library built for carrier-grade SMSC and A2P messaging gateways.
+
+
+
+- **[OpenSMPP (Logica SMPP)](https://github.com)**  
+
+  Classic open-source Java SMPP protocol stack and simulator suite used to build and test custom SMSC connectors and Sender ID routing logic.
+
+
+
+- **[Novu](https://github.com)**  
+
+  Open-source notification infrastructure platform providing a unified API and workflow engine to orchestrate branded SMS Sender IDs alongside email, push, and in-app alerts.
+
+
+
+- **[Apprise](https://github.com)**  
+
+  Unified open-source notification library supporting 90+ messaging services including Twilio, Vonage, Sinch, Plivo, ClickSend, and custom HTTP/SMPP SMS gateways.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[Melon / SMPP-Simulator (Selenium / Melrose Labs)](https://github.com)** for testing SMPP v3.4/v5.0 binds, Alphanumeric TON/NPI flags, and delivery receipt callbacks locally.
+
+- **[libphonenumber (Google)](https://github.com)** for parsing, validating, and E.164-formatting destination phone numbers before regional Sender ID routing.
+
+- **[Textbelt (Open-Source Core)](https://github.com)** for a simple, self-hosted Node.js REST API wrapper for sending outgoing SMS notifications.
+
+- **[Osmocom NITB / OsmoMSC](https://github.com)** for open-source GSM/3G core network and SMSC infrastructure in private cellular/telecom deployments.
+
+- **[Chatwoot](https://github.com)** for open-source omnichannel customer messaging integrating Twilio, Bandwidth, and custom SMS webhooks.
+
+
+
+**Frameworks for building custom systems**: Combine **Jasmin SMS Gateway** or **Kannel** (carrier-grade SMPP v3.4 routing & Alphanumeric `TON=5` Sender ID rewriting) with **Google libphonenumber** (E.164 normalization & country rules), **Novu** (multi-channel notification workflows & fallback), and **SMPP Simulator** (local PDU testing) for a complete self-hosted branded SMS infrastructure.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
+2. Add/edit entries in `README.md` (follow existing format).
+
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+4. Submit PR with a short explanation.
+
+
+
+Star the repo if you find it useful!
+
+
+
+## Disclaimer
+
+
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+
+- Branded Alphanumeric Sender IDs are **one-way only** (recipients cannot reply directly) and are strictly regulated by regional telecom authorities (such as **TRAI DLT** registration in India, **10DLC** in the US, and sender registries in the UK, Singapore, and UAE); sending unregistered alphanumeric traffic may result in carrier blocking or fines.
+
+- Self-hosted SMPP gateways require direct commercial agreements with licensed telecom carriers or A2P aggregators to inject custom Alphanumeric Sender IDs (`TON=5`).
+
+
+
+---
+
+
+
+**Made for telecom engineers, CPaaS developers, messaging architects, and open-source builders.**  
+
 Let's make business messaging more transparent, programmable, and open.
