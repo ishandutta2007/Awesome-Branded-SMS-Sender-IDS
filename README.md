@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Twilio Alphanumeric Sender IDs (Messaging Services)](https://twilio.com)**  
-
-  Cloud communications platform supporting dynamic and pre-registered Alphanumeric Sender IDs across 140+ countries with automatic fallback to long codes/short codes and intelligent routing.
-
-
-
-- **[Sinch](https://sinch.com)**  
-
-  Global enterprise cloud communications provider offering direct Tier-1 carrier connections, branded Alphanumeric Sender IDs, RCS Business Messaging, and regional compliance management.
-
-
-
-- **[Vonage (Communications APIs)](https://vonage.com)**  
-
-  Global CPaaS platform delivering branded Sender IDs, programmable SMS/OTP APIs, adaptive routing, and automated regulatory registration across international markets.
-
-
-
-- **[Infobip](https://infobip.com)**  
-
-  Omnichannel cloud communications platform featuring global branded SMS Sender IDs, local DLT/carrier registration assistance, SMPP/HTTP APIs, and failover delivery.
-
-
-
-- **[Bird (formerly MessageBird)](https://bird.com)**  
-
-  Global cloud messaging and CRM platform supporting custom Alphanumeric Sender IDs, high-throughput A2P SMS delivery, and multi-channel fallback (WhatsApp, RCS, SMS).
-
-
-
-- **[Plivo](https://plivo.com)**  
-
-  Enterprise cloud communications platform providing Alphanumeric Sender IDs, Powerpack number pooling, carrier-grade SMS APIs, and global compliance onboarding.
-
-
-
-- **[Telnyx](https://telnyx.com)**  
-
-  Carrier-grade private network CPaaS offering global Alphanumeric Sender IDs, Mission Control Portal management, SMPP connectivity, and real-time delivery webhooks.
-
-
-
-- **[ClickSend](https://clicksend.com)**  
-
-  Cloud business communications gateway supporting custom Alpha Tags (Sender IDs), REST/SMPP APIs, email-to-SMS, and bulk transactional messaging.
-
-
-
-- **[Bandwidth](https://bandwidth.com)**  
-
-  Tier-1 network-owning CPaaS provider offering enterprise A2P messaging, short codes, toll-free, and international Alphanumeric Sender ID routing.
-
-
-
-- **[Telesign](https://telesign.com)**  
-
-  Digital identity and programmable communications platform specializing in branded OTP/2FA SMS delivery, phone-number intelligence, and global anti-fraud routing.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Twilio Alphanumeric Sender IDs](https://twilio.com)** | Cloud communications platform supporting dynamic and pre-registered Alphanumeric Sender IDs across 140+ countries with automatic fallback and intelligent routing. | Starts at $0.0079/SMS (US) | $15.50 trial credit, verified numbers only, no CC required |
+| **[Sinch](https://sinch.com)** | Global enterprise cloud communications provider offering direct Tier-1 carrier connections, branded Alphanumeric Sender IDs, RCS Business Messaging, and regional compliance. | Starts at $0.0078/SMS (US) | $2.00 free test credit upon signup, sandbox testing |
+| **[Vonage (Communications APIs)](https://vonage.com)** | Global CPaaS platform delivering branded Sender IDs, programmable SMS/OTP APIs, adaptive routing, and automated regulatory registration across international markets. | Starts at $0.0076/SMS (US) | €2.00 free trial credit, whitelisted test numbers |
+| **[Infobip](https://infobip.com)** | Omnichannel cloud communications platform featuring global branded SMS Sender IDs, local DLT/carrier registration assistance, SMPP/HTTP APIs, and failover delivery. | Starts at $0.0075/SMS (US) | Free trial with 100 test SMS, 14-day sandbox access |
+| **[Bird (formerly MessageBird)](https://bird.com)** | Global cloud messaging and CRM platform supporting custom Alphanumeric Sender IDs, high-throughput A2P SMS delivery, and multi-channel fallback (WhatsApp, RCS, SMS). | Starts at $0.0065/SMS (US) | Free developer account with $1.00 test credit |
+| **[Plivo](https://plivo.com)** | Enterprise cloud communications platform providing Alphanumeric Sender IDs, Powerpack number pooling, carrier-grade SMS APIs, and global compliance onboarding. | Starts at $0.0055/SMS (US) | Free trial credit ($5.00) for sandboxed testing |
+| **[Telnyx](https://telnyx.com)** | Carrier-grade private network CPaaS offering global Alphanumeric Sender IDs, Mission Control Portal management, SMPP connectivity, and real-time delivery webhooks. | Starts at $0.0040/SMS (US) | $5.00 free testing credit, no monthly commitment |
+| **[ClickSend](https://clicksend.com)** | Cloud business communications gateway supporting custom Alpha Tags (Sender IDs), REST/SMPP APIs, email-to-SMS, and bulk transactional messaging. | Starts at $0.0091/SMS (US) | $2.00 free trial credit, no CC required |
+| **[Bandwidth](https://bandwidth.com)** | Tier-1 network-owning CPaaS provider offering enterprise A2P messaging, short codes, toll-free, and international Alphanumeric Sender ID routing. | Starts at $0.0040/SMS (US) | 14-day developer sandbox trial with test credits |
+| **[Telesign](https://telesign.com)** | Digital identity and programmable communications platform specializing in branded OTP/2FA SMS delivery, phone-number intelligence, and global anti-fraud routing. | Starts at $0.0072/SMS (US) | Free trial with 500 API requests/SMS test credits |
 
 
 
